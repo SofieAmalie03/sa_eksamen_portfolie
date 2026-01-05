@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sofie Amalie | Portfolio – Multimediedesign</title>
+
+    <link rel="icon" href="img/favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="icon" href="img/favicon.png?v=2" type="image/png" />
+
+    <link rel="stylesheet" href="css/generel.css" />
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+
+  <body>
+    <div id="intro" class="intro" aria-hidden="true">
+      <div class="intro_inner" id="introInner"></div>
+    </div>
+
+    <header class="Menu" id="top">
+      <nav class="nav" aria-label="Hovednavigation">
+        <ul class="nav_links">
+          <li><a href="index.html" aria-current="page">Forside</a></li>
+          <li><a href="ommig.html">Om mig</a></li>
+          <li><a href="01Grundlaeggendeweb.html">Grundlæggende web</a></li>
+          <li><a href="02UXUI.html">Grundlæggende UX/UI</a></li>
+          <li>
+            <a href="03Brugergraensefladeudvikling.html"
+              >Brugergrænsefladeudvikling</a
+            >
+          </li>
+          <li>
+            <a href="04Grundlaeggendeindhold.html">Grundlæggende indhold</a>
+          </li>
+        </ul>
+
+        <button
+          class="burger"
+          type="button"
+          aria-label="Åbn menu"
+          aria-expanded="false"
+          aria-controls="burger_menu"
+        >
+          ☰
+        </button>
+
+        <ul class="burger_menu" id="burger_menu" hidden>
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="ommig.html">Om mig</a></li>
+          <li><a href="01Grundlaeggendeweb.html">Grundlæggende web</a></li>
+          <li><a href="02UXUI.html">Grundlæggende UX/UI</a></li>
+          <li>
+            <a href="03Brugergraensefladeudvikling.html"
+              >Brugergrænsefladeudvikling</a
+            >
+          </li>
+          <li>
+            <a href="04Grundlaeggendeindhold.html">Grundlæggende indhold</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="Hoved_text" aria-label="Hero">
+        <img
+          class="hero_img"
+          src="img/mig.herobillede.webp"
+          alt="Billede fra Sofie Amalies portfolio"
+        />
+
+        <div class="hero_content">
+          <img class="hero_logo" src="img/SA.logoTHEjaja.svg" alt="SA logo" />
+          <h1>SOFIE AMALIE</h1>
+          <p>Portfolio · multimediedesign</p>
+          <a class="cta" href="#Theme_Section">Se mit arbejde</a>
+
+          <div class="scroll_wrap">
+            <p class="scroll_hint">Scroll</p>
+            <p class="scroll_pil">↓</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="Om_mig_Section" id="Om_mig_Section">
+        <h2>Hvem er Sofie Amalie?</h2>
+
+        <div class="grid_1-1">
+          <article class="SofieAmalie_text">
+            <h3>Kort om mig</h3>
+            <p>
+              Jeg hedder Sofie Amalie, og jeg arbejder med UX/UI og visuel
+              identitet. Jeg kan godt lide at arbejde struktureret og have fokus
+              på brugeren.
+            </p>
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Debitis
+              ratione unde veniam voluptatem, facilis molestias ad quod eaque
+              libero minima, vitae nulla dignissimos voluptatum quia omnis eos
+              vero nemo nostrum?
+            </p>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia
+              magni excepturi facere voluptate error itaque ducimus voluptas
+              velit ipsa, rem tempora perspiciatis delectus, earum voluptatibus
+              adipisci unde ut alias quia!
+            </p>
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Debitis
+              ratione unde veniam voluptatem, facilis molestias ad quod eaque
+              libero minima, vitae nulla dignissimos voluptatum quia omnis eos
+              vero nemo nostrum?
+            </p>
+            <a class="Button" href="ommig.html">Vil du vide mere?</a>
+          </article>
+
+          <div class="SofieAmalie_img">
+            <img src="img/migibilen.webp" alt="Portræt af Sofie Amalie" />
+          </div>
+        </div>
+
+        <div class="image_modal" id="imageModal" aria-hidden="true">
+          <div class="image_modal_content">
+            <button class="image_modal_close" aria-label="Luk billede">
+              ×
+            </button>
+            <img src="img/migibilen.webp" alt="Portræt af Sofie Amalie" />
+            <p class="image_modal_caption">
+              Dette billede af mig er genereret med hjælp af AI med udgangspunkt
+              i billeder af mig, mit moodboard og styletile
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="Theme_Section" id="Theme_Section">
+        <h2>Temaer på 1. semester</h2>
+
+        <div class="grid_1-1">
+          <a
+            class="card Grundlaeggende_web_text"
+            href="01Grundlaeggendeweb.html"
+          >
+            <div class="card_img">
+              <img
+                src="img/migibilen.webp"
+                alt="Preview af Grundlæggende web"
+              />
+            </div>
+
+            <div class="card_content">
+              <h3>Grundlæggende web</h3>
+              <p>Mobilsite / studiestartsprøven</p>
+              <span class="Button">Se mit arbejde</span>
+            </div>
+          </a>
+
+          <a class="card Grundlaeggend_UX_UI_text" href="02UXUI.html">
+            <div class="card_img">
+              <img
+                src="img/migibilen.webp"
+                alt="Preview af Grundlæggende UX/UI"
+              />
+            </div>
+
+            <div class="card_content">
+              <h3>Grundlæggende UX/UI</h3>
+              <p>Emnesite / Pizzaverse</p>
+              <span class="Button">Se mit arbejde</span>
+            </div>
+          </a>
+
+          <a
+            class="card Grundlaeggende_Brugergraensefladeudvikling_text"
+            href="03Brugergraensefladeudvikling.html"
+          >
+            <div class="card_img">
+              <img
+                src="img/migibilen.webp"
+                alt="Preview af Grundlæggende brugergrænsefladeudvikling"
+              />
+            </div>
+
+            <div class="card_content">
+              <h3>Grundlæggende brugergrænsefladeudvikling</h3>
+              <p>Emergencysite / NVD</p>
+              <span class="Button">Se mit arbejde</span>
+            </div>
+          </a>
+
+          <a
+            class="card Grundlaeggende_Indhold_text"
+            href="04Grundlaeggendeindhold.html"
+          >
+            <div class="card_img">
+              <img
+                src="img/migibilen.webp"
+                alt="Preview af Grundlæggende indhold"
+              />
+            </div>
+
+            <div class="card_content">
+              <h3>Grundlæggende indhold</h3>
+              <p>Virksomhedssite / OSFrisørartikler</p>
+              <span class="Button">Se mit arbejde</span>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="Footer">
+      <div class="grid_2-1-2 footer_grid">
+        <section class="footer_col footer_left" aria-label="Sociale links">
+          <a href="index.html#top" aria-label="Gå til forsiden">
+            <img
+              src="img/SA.logoTHEjaja.svg"
+              alt="Sofie Amalie logo"
+              class="logo_footer"
+            />
+          </a>
+
+          <p class="footer_label">Sociale Links</p>
+          <hr class="footer_rule" />
+
+          <ul class="social_list">
+            <li>
+              <a
+                href="mailto:soch0005@stud.ek.dk"
+                aria-label="Send mail til Sofie Amalie"
+              >
+                <img src="img/email-svgrepo-com.svg" alt="" />
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://github.com/SofieAmalie03/SA_-portfolio1.semester"
+                target="_blank"
+                rel="noopener"
+                aria-label="Sofie Amalies GitHub"
+              >
+                <img src="img/github.svg" alt="" />
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.instagram.com/sofie_amalie.holst/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Sofie Amalies Instagram"
+              >
+                <img src="img/instagram.svg" alt="" />
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.linkedin.com/in/sofie-amalie-holst-199241339/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Sofie Amalies LinkedIn"
+              >
+                <img src="img/linkedin-161-svgrepo-com.svg" alt="" />
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <nav class="footer_col footer_nav" aria-label="Footer navigation">
+          <h3 class="footer_title">Navigation</h3>
+          <ul class="footer_list">
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="ommig.html">Hvem er Sofie Amalie?</a></li>
+            <li><a href="#Theme_Section">Temaer på 1. semester</a></li>
+          </ul>
+        </nav>
+
+        <section
+          class="footer_col footer_right"
+          aria-label="Kontaktinformationer"
+        >
+          <h3 class="footer_name">SOFIE&nbsp;&nbsp;AMALIE</h3>
+          <p class="footer_sub">Portfolio · multimediedesign</p>
+
+          <hr class="footer_rule" />
+
+          <p class="footer_kontakt_title">Kontaktinformationer:</p>
+          <p class="footer_kontakt">
+            Email: <a href="mailto:soch0005@stud.ek.dk">soch0005@stud.ek.dk</a
+            ><br />
+            Tlf: 24998586
+          </p>
+        </section>
+      </div>
+
+      <p class="copyright">© 2026 Sofie Amalie</p>
+    </footer>
+
+    <script src="js/index.js" defer></script>
+  </body>
+</html>
